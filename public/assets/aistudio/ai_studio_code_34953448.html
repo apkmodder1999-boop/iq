@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NT - Next Toppers</title>
+  <meta name="description" content="Stream courses, subjects, topics, and video lectures from Next Toppers." />
+  <meta property="og:title" content="NT - Next Toppers" />
+  <meta property="og:description" content="Stream courses, subjects, topics, and video lectures from Next Toppers." />
+  <link rel="icon" type="image/jpeg" href="https://learntopper.in/logo.jpg" />
+  <link rel="shortcut icon" type="image/jpeg" href="https://learntopper.in/logo.jpg" />
+  <link rel="apple-touch-icon" href="https://learntopper.in/logo.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <!-- Anti-flash: apply theme before any paint -->
+  <script>
+    (function(){
+      var t = localStorage.getItem("cwv-theme");
+      if (!t) t = window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+      document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+</head>
+<body>
+  <div id="app"></div>
+
+  <!-- Telegram Popup -->
+  <div class="popup-overlay active" id="tgPopup">
+    <div class="premium-popup">
+      <div class="popup-circle-avatar">
+        <img src="learntopper.in/logo.jpg" alt="Learn Topper Telegram Community" onerror="this.src='https://learntopper.in/logo.jpg'" />
+      </div>
+      
+      <div class="popup-header-row">
+        <div class="popup-header-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: currentColor;">
+            <line x1="22" y1="2" x2="11" y2="13"></line>
+            <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+          </svg>
+        </div>
+        <h3 class="popup-title">Join Our Telegram</h3>
+      </div>
+      
+      <p class="popup-desc">
+        Follow us on Telegram for connecting with us and any problems whatever. Createcool logo send on each landing!
+      </p>
+      
+      <a href="https://t.me/+S8QjNZ6sLeA2MWE1" target="_blank" rel="noopener" class="tg-popup-btn" id="joinBtn">
+        Join @learn_topper
+      </a>
+      
+      <span class="popup-maybe-later" id="closePopup">
+        Maybe Later
+      </span>
+    </div>
+  </div>
+
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
